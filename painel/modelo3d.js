@@ -226,9 +226,9 @@ async function iniciar3D() {
   let THREE, OrbitControls, GLTFLoader;
   try {
     [THREE, { OrbitControls }, { GLTFLoader }] = await Promise.all([
-      import(CDN + "/+esm"),
-      import(CDN + "/examples/jsm/controls/OrbitControls.js/+esm"),
-      import(CDN + "/examples/jsm/loaders/GLTFLoader.js/+esm"),
+      import("./vendor/three.module.js"),
+      import("./vendor/OrbitControls.js"),
+      import("./vendor/GLTFLoader.js"),
     ]);
   } catch (e) {
     throw new Error("Não foi possível carregar o visualizador 3D (three.js do CDN). Confira a conexão com a internet.");

@@ -1429,6 +1429,7 @@ $("#refresh").onclick=()=>{LT_CACHE=null;carregar()};
 document.querySelectorAll(".toolbar select,.toolbar input").forEach(el=>el.onchange=carregar);
 window.onhashchange=carregar;carregar();
 </script>
+<style>@media(max-width:700px){#verVideo{bottom:auto!important;top:40px;right:12px!important;padding:8px 14px!important;font-size:13px!important}}</style>
 <button id="verVideo" style="position:fixed;right:18px;bottom:18px;z-index:50;background:#179930;color:#fff;border:0;border-radius:999px;padding:12px 20px;font:600 15px Montserrat,system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.35);cursor:pointer">▶ Vídeo do Prumo</button>
 <dialog id="dlgVideo" style="padding:0;border:0;background:#000;max-width:92vw;width:1280px"><video id="vidPrumo" src="prumo-lancamento.mp4" controls playsinline preload="metadata" style="width:100%;display:block"></video><button onclick="this.parentElement.close();document.getElementById('vidPrumo').pause()" style="position:absolute;top:8px;right:8px">Fechar ×</button></dialog>
 <script>document.getElementById("verVideo").onclick=()=>document.getElementById("dlgVideo").showModal()</script>
